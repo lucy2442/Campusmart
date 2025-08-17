@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import Navbar from "../Components/Navbar";
+// import Navbar from "../Components/Navbar";
 
 function Login() {
   const navigate = useNavigate();
@@ -61,7 +61,7 @@ function Login() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-cyan-300 to-blue-400">
-      <Navbar /> {/* Navbar always visible */}
+      {/* <Navbar /> Navbar always visible */}
 
       <div className="flex items-center justify-center px-4 py-10">
         <div className="bg-white rounded-2xl shadow-lg w-full max-w-md p-6">
